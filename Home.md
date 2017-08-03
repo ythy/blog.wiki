@@ -1,9 +1,10 @@
 # Jquery  
-1.  [[target vs currentTarget|Jquery---target-vs-currentTarget]] 
+* [[target vs currentTarget|Jquery---target-vs-currentTarget]] 
 # ECMAScript
-# TypeScript  
+# TypeScript 
+* [[keyof|TypeScript---keyof]] 
 # Flex 
-1. [[wmode|Flash---wmode]]
+* [[wmode|Flash---wmode]]
 
 
 
