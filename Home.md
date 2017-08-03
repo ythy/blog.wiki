@@ -1,6 +1,6 @@
 # Jquery  
 * [[target vs currentTarget|Jquery---target-vs-currentTarget]] 
-* [[:visible|jquery---:visible]]
+* [[check if an element is hidden|jquery---:visible]]
 # ECMAScript
 # TypeScript 
 * [[generic keyof T|TypeScript---:-keyof-T]] 
