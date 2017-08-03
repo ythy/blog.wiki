@@ -5,6 +5,7 @@
 * [[generic keyof T|TypeScript---:-keyof-T]] 
 # Flex 
 * [[wmode|Flash---wmode]]
+* [[Auto resize image to fill box|Flex---Images-fill-box]]
 
 
 
