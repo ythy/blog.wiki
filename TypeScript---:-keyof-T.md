@@ -1,6 +1,6 @@
 # generic用法
 
-以Combobox数据源为例， 数据源类型为`Array<T>`, labelFiled属性可设置为  `typeof T`, 例子：   
+以Combobox数据源为例， 数据源类型为`Array<T>`, labelFiled属性可设置为  `keyof T`, 例子：   
 
     class Select<T>{   
       mLabelFiled:keyof T = null;
