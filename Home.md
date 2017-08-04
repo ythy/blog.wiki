@@ -2,6 +2,7 @@
 * [[target vs currentTarget|Jquery---target-vs-currentTarget]] 
 * [[check if an element is hidden|jquery---:visible]]
 # ECMAScript
+* [[promise chains 项目应用|ECMAScript---Promise-chains]] 
 # TypeScript 
 * [[generic keyof T|TypeScript---:-keyof-T]] 
 # Flex 
