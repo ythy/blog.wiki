@@ -8,6 +8,8 @@
 # Flex 
 * [[wmode|Flash---wmode]]
 * [[Auto resize image to fill box|Flex---Images-fill-box]]
+# Others
+* [[Git 操作|git]]
 
 
 
