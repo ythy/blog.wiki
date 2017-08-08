@@ -5,3 +5,7 @@
 * moment.js的初始化  
   正确： `import moment from 'moment';`  
   错误： `import * as moment from 'moment';`    
+* moment.js format  
+  正确： `moment(`${elem.mDate} ${elem.mTime}`, 'YYYY-MM-DD HHmmss')`  
+  错误： `moment(`${elem.mDate} ${elem.mTime}`)`   
+  报错信息： Deprecation warning: value provided is not in a recognized RFC2822 or ISO format. moment construction falls back to js Date(), which is not reliable across all browsers and versions. Non RFC2822/ISO date formats are discouraged and will be removed in an upcoming major release. Please refer to http://momentjs.com/guides/#/warnings/js-date/ for more info. 
