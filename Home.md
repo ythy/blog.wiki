@@ -4,7 +4,7 @@
 # ECMAScript
 * [[promise chains 项目应用|ECMAScript---Promise-chains]] 
 # TypeScript 
-* [[常见问题汇总|TypeScript---1]] 
+* [[常见问题汇总|TypeScript---常见问题]] 
 * [[generic keyof T|TypeScript---:-keyof-T]] 
 # Flex 
 * [[wmode|Flash---wmode]]
