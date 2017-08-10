@@ -13,3 +13,8 @@
   
       usePoint: 'Y' | 'N'; //是否使用积分 Y - 使用 N - 不使用  
   这样可以校验  usePoint 值是否不符合约定
+
+* 接口的使用  
+  
+  错误： `let request:GBPurchaseRequsetInfo = {};`  
+  正确： `let request:GBPurchaseRequsetInfo = <GBPurchaseRequsetInfo >{};`  需要强转
