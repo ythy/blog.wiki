@@ -15,6 +15,13 @@
   这样可以校验  usePoint 值是否不符合约定
 
 * 接口的使用  
-  
   错误： `let request:GBPurchaseRequsetInfo = {};`  
   正确： `let request:GBPurchaseRequsetInfo = <GBPurchaseRequsetInfo >{};`  需要强转
+* 方法类型的声明  
+  1. 通过接口定义： `resolve:ResolveCallback`  
+
+         interface ResolveCallback{  
+           (json:UJsonRespond):void;  
+         }  
+  2. `resolve:{(json:UJsonRespond):void}`
+  3. `resolve:(json:UJsonRespond) => void`
