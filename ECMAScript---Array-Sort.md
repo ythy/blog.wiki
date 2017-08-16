@@ -17,5 +17,5 @@ If _compareFunction_ is supplied, the array elements are sorted according to the
 * compareFunction(a, b) must always return the same value when given a specific pair of elements a and b as its two arguments. If inconsistent results are returned then the sort order is undefined.
 
  
-# conclusion  
+# Conclusion  
 return a - b 升序；  return b - a 降序
