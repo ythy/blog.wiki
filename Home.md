@@ -3,6 +3,7 @@
 * [[check if an element is hidden|jquery---:visible]]
 # ECMAScript
 * [[promise chains 项目应用|ECMAScript---Promise-chains]] 
+* [[Array Sort|ECMAScript---Array-Sort]]
 # TypeScript 
 * [[常见问题汇总|TypeScript---常见问题]] 
 * [[generic keyof T|TypeScript---:-keyof-T]] 
