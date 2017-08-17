@@ -1,6 +1,7 @@
 # Jquery  
 * [[target vs currentTarget|Jquery---target-vs-currentTarget]] 
 * [[check if an element is hidden|jquery---:visible]]
+* `display: none` 不能正确测量高度
 # ECMAScript
 * [[promise chains 项目应用|ECMAScript---Promise-chains]] 
 * [[Array Sort|ECMAScript---Array-Sort]]
