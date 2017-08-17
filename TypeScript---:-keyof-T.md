@@ -20,4 +20,20 @@
         $('#select_showtext').html(text);
       }   
 
-    }
+    }  
+
+# generic 实例化问题
+
+实例化Class 要标明T类型， 例子： 
+
+    class RadioGroup<T>{  
+      setup(elem:JQuery, data:Array<T>, keyName: keyof T):RadioGroup<T>{  
+        return this;  
+      }  
+    }  
+
+    mSpecRadioGroup:URadioGroup<MItemSpecInfo>;  
+    this.mSpecRadioGroup = new URadioGroup<MItemSpecInfo>().setup($('#specbox'), this.mCurrentSpecData.itemSpecInfo, 
+                  'specName' )
+
+以上 如果 `new URadioGroup<MItemSpecInfo>()` 不标明T类型的话 `keyName: keyof T` 此参数类型会变为 never
