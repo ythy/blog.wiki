@@ -10,8 +10,9 @@
   错误： `moment(`${elem.mDate} ${elem.mTime}`)`   
   报错信息： Deprecation warning: value provided is not in a recognized RFC2822 or ISO format. moment construction falls back to js Date(), which is not reliable across all browsers and versions. Non RFC2822/ISO date formats are discouraged and will be removed in an upcoming major release. Please refer to http://momentjs.com/guides/#/warnings/js-date/ for more info.
 * type 在接口中的使用  
-  
-      usePoint: 'Y' | 'N'; //是否使用积分 Y - 使用 N - 不使用  
+  ```
+  usePoint: 'Y' | 'N'; //是否使用积分 Y - 使用 N - 不使用  
+  ```
   这样可以校验  usePoint 值是否不符合约定
 
 * 接口的使用  
@@ -19,9 +20,10 @@
   正确： `let request:GBPurchaseRequsetInfo = <GBPurchaseRequsetInfo >{};`  需要强转
 * 方法类型的声明  
   1. 通过接口定义： `resolve:ResolveCallback`  
-
-         interface ResolveCallback{  
-           (json:UJsonRespond):void;  
-         }  
+    ```
+    interface ResolveCallback{  
+      (json:UJsonRespond):void;  
+    }  
+    ```
   2. `resolve:{(json:UJsonRespond):void}`
   3. `resolve:(json:UJsonRespond) => void`
