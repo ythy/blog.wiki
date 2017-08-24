@@ -7,6 +7,7 @@
 * [[选择器常见问题|Jquery---选择器]]
 * `window.open` 不能隐藏地址栏
 * [Datepicker](https://github.com/fengyuanchen/datepicker) 控件不能引用src文件夹下的CSS 
+* _:selected_ Selector `$( "select option:selected" )` 
 # ECMAScript
 * [[promise chains 项目应用|ECMAScript---Promise-chains]] 
 * [[Array Sort|ECMAScript---Array-Sort]]
