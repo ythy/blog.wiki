@@ -1,9 +1,10 @@
 # 注意事项
 1. 相同元素删除后再添加， 原选择无效，  
-
-       const $elem = $('span');  
-       $elem.empty();  
-       $('span').appendTo('body');  
+   ```
+   const $elem = $('span');  
+   $elem.empty();  
+   $('span').appendTo('body');  
+   ```  
     `$elem` 此时无效  
 2. ID选择器  针对重复ID的元素，只能选中第一个元素，而不是所有的元素
 3. 选择器内容会随时变化， 例：  
