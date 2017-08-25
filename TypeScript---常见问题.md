@@ -27,3 +27,10 @@
      ```
   2. `resolve:{(json:UJsonRespond):void}`
   3. `resolve:(json:UJsonRespond) => void`
+* export & import
+  ```
+  module.exports = {
+    sha256_digest: sha256_digest
+  };
+  ```
+  类似这种没有用 export default 的模块， 不能用 import X from 'x' 而要用 import * as X from 'x'
