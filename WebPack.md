@@ -1,3 +1,4 @@
+> WebPack 2.0 不支持IE8
 # Modules
 The **import** and **export** statements have been standardized in [ES2015](https://babeljs.io/learn-es2015/). Although they are not supported in most browsers yet, webpack does support them out of the box.
 
