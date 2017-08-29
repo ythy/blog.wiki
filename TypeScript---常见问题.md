@@ -34,7 +34,7 @@
   };
   ```
   类似这种没有用 export default 的模块， 不能用 import X from 'x' 而要用 import * as X from 'x'
-* 接口声明文件 如果 有 `import` 声明不生效
+* 接口声明文件 如果 有 `import` 或 `export`声明不生效
   ```
   import 'uuid';
   interface IA{
