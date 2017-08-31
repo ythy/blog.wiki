@@ -19,6 +19,7 @@
 # Flex 
 * [[wmode|Flash---wmode]]
 * [[Auto resize image to fill box|Flex---Images-fill-box]]
+* [[AIR 横版打印|AIR--横版打印]]
 # Others
 * [[Git 操作|git]]
 * [[WebPack 汇总|WebPack]]
