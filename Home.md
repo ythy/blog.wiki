@@ -10,6 +10,7 @@
 * _:selected_ Selector `$( "select option:selected" )` 
 * [[重复监听BUG|Jquery---重复监听]]
 * [[disable-the-hyperlink|disable-the-hyperlink]]
+* `height: auto !important;` 设置CSS最高优先级
 # ECMAScript
 * [[promise chains 项目应用|ECMAScript---Promise-chains]] 
 * [[Array Sort|ECMAScript---Array-Sort]]
