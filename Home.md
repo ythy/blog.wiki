@@ -15,7 +15,7 @@
 * [[.prop() vs .attr()|.prop()-vs-.attr()]]
 * `E + F`  选择器中`F`不能是组合选择 `例： div input`
 * [[Vertical-align|Vertical-align-middle]]
-* [[CSS Cscading|CSS-Cascading]]
+* [[CSS Cascading|CSS-Cascading]]
 # ECMAScript
 * [[promise chains 项目应用|ECMAScript---Promise-chains]] 
 * [[Array Sort|ECMAScript---Array-Sort]]
