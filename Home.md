@@ -1,7 +1,6 @@
 # Jquery  
 * [[target vs currentTarget|Jquery---target-vs-currentTarget]] 
 * [[check if an element is hidden|jquery---:visible]]
-* `display: none` 不能正确测量高度
 * [[width vs innerWidth etc. |Jquery---width]]
 * [[父容器高度为0常见情况|Jquery---父容器高度0]]
 * [[选择器常见问题|Jquery---选择器]]
@@ -9,14 +8,16 @@
 * [Datepicker](https://github.com/fengyuanchen/datepicker) 控件不能引用src文件夹下的CSS 
 * _:selected_ Selector `$( "select option:selected" )` 
 * [[重复监听BUG|Jquery---重复监听]]
-* [[disable-the-hyperlink|disable-the-hyperlink]]
-* `height: auto !important;` 设置CSS最高优先级
 * [[radio操作|Jquery---radio]]
 * [[.prop() vs .attr()|.prop()-vs-.attr()]]
+* [[接收POP返回值|window.opener]]
+# CSS
+* `display: none` 不能正确测量高度
+* [[disable-the-hyperlink|disable-the-hyperlink]]
+* `height: auto !important;` 设置CSS最高优先级
 * `E + F`  选择器中`F`不能是组合选择 `例： div input`
 * [[Vertical-align|Vertical-align-middle]]
 * [[CSS Cascading|CSS-Cascading]]
-* [[接收POP返回值|window.opener]]
 # ECMAScript
 * [[promise chains 项目应用|ECMAScript---Promise-chains]] 
 * [[Array Sort|ECMAScript---Array-Sort]]
