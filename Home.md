@@ -25,6 +25,7 @@
 * [[block-scoped|ECMAScript---block-scoped]]
 * [[Function.name 的错误使用|Function.name--BUG]]
 * `Map Constructor argument: new Map(iterable) ` IE 不支持
+* `import 'babel-polyfill';` 用到的页面倒要引入 例: `Map`
 # TypeScript 
 * [[常见问题汇总|TypeScript---常见问题]] 
 * [[generic keyof T|TypeScript---:-keyof-T]] 
