@@ -24,6 +24,7 @@
 * [[Array Sort|ECMAScript---Array-Sort]]
 * [[block-scoped|ECMAScript---block-scoped]]
 * [[Function.name 的错误使用|Function.name--BUG]]
+* `Map Constructor argument: new Map(iterable) ` IE 不支持
 # TypeScript 
 * [[常见问题汇总|TypeScript---常见问题]] 
 * [[generic keyof T|TypeScript---:-keyof-T]] 
