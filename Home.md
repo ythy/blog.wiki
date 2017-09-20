@@ -12,6 +12,7 @@
 * [[.prop() vs .attr()|.prop()-vs-.attr()]]
 * [[接收POP返回值|window.opener]]
 * [[标签属性值要用引号扩起|标签属性值要用引号]]
+* `import 'babel-polyfill';` 全局针对函数内起效， 函数外需要单独引用
 # CSS
 * `display: none` 不能正确测量高度
 * [[disable-the-hyperlink|disable-the-hyperlink]]
