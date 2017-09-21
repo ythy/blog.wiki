@@ -4,7 +4,8 @@ COMPANY_CODE    INVOICE_NO    IMA_INVOICE_NO
  XXX             XXX           XXX 
  XXX             XXX           XXX 
 ```
-> COMPANY_CODE相同的前提下,INVOICE_NO的每个值与IMA_INVOICE_NO列都比较一遍, 然后把有这种重复的INVOICE_NO返回  
+> COMPANY_CODE相同的前提下,INVOICE_NO的每个值与IMA_INVOICE_NO列都比较一遍, 然后把有这种重复的INVOICE_NO返回 
+ 
 SQL：
 ```
 select distinct(x1) 
