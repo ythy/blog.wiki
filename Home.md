@@ -20,6 +20,7 @@
 * `E + F`  选择器中`F`不能是组合选择 `例： div input`
 * [[Vertical-align|Vertical-align-middle]]
 * [[CSS Cascading|CSS-Cascading]]
+* [[white-space用法|white-space-property]]
 # ECMAScript
 * [[promise chains 项目应用|ECMAScript---Promise-chains]] 
 * [[Array Sort|ECMAScript---Array-Sort]]
