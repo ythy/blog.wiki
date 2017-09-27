@@ -21,6 +21,7 @@
 * [[Vertical-align|Vertical-align-middle]]
 * [[CSS Cascading|CSS-Cascading]]
 * [[white-space用法|white-space-property]]
+* [[text-transform用法|text-transform]]
 # ECMAScript
 * [[promise chains 项目应用|ECMAScript---Promise-chains]] 
 * [[Array Sort|ECMAScript---Array-Sort]]
