@@ -27,5 +27,4 @@ execShellCmd("input tap 40 100");
 ```
 
 ### 要点
-1. 获取点击坐标时 `event.getRawX()` 坐标是不包括手机顶部状态栏的， 所以计算 `input tap` 坐标时，  
-  Y值要加上状态栏高度。
+1. 获取点击坐标时 `event.getRawX()` 坐标是不包括手机顶部状态栏的， 所以计算 `input tap` 坐标时，Y值要加上状态栏高度。
