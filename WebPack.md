@@ -15,6 +15,15 @@ PostCSS is a tool for transforming styles with JS plugins. These plugins can lin
 * `autoprefixer`  adds vendor prefixes, using data from Can I Use.
 * `postcss-cssnext`  allows you to use future CSS features today (includes  `autoprefixer ).
 # Css Loader 
-The  `css-loader` interprets  `@import`  and  `url()`  like  import/require()  and will resolve them.
+> Interprets  `@import`  and  `url()`  like  import/require()  and will resolve them.
 # Style Loader
-Adds CSS to the DOM by injecting a  `<style>`  tag
+> Adds CSS to the DOM by injecting a  `<style>`  tag
+# Extract Text Plugin
+> Extract text from a bundle, or bundles, into a separate file.  
+
+It moves all the required  *.css  modules in entry chunks into a separate CSS file. So your styles are no longer inlined into the JS bundle, but in a separate CSS file ( styles.css ). If your total stylesheet volume is big, it will be faster because the CSS bundle is loaded in parallel to the JS bundle.
+# html webpack plugin
+> Simplifies creation of HTML files to serve your webpack bundles. 
+
+If you have multiple webpack entry points, they will all be included with  script  tags in the generated HTML.  
+If you have any CSS assets in webpack's output (for example, CSS extracted with the ExtractTextPlugin) then these will be included with  `<link>`  tags in the HTML head.
