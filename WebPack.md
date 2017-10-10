@@ -15,9 +15,26 @@ PostCSS is a tool for transforming styles with JS plugins. These plugins can lin
 * `autoprefixer`  adds vendor prefixes, using data from Can I Use.
 * `postcss-cssnext`  allows you to use future CSS features today (includes  `autoprefixer ).
 # Css Loader 
-> Interprets  `@import`  and  `url()`  like  import/require()  and will resolve them.
+> Interprets  `@import`  and  `url()`  like  import/require()  and will resolve them.  
+
+` modules ` The query parameter  modules  enables the CSS Modules spec.  
+` camelCase ` By default, the exported JSON keys mirror the class names. If you want to camelize class names (useful in JS), pass the query parameter  camelCase  to css-loader.  
+
+当使用modules模式时，所有的CSS模块的.classname 选择器作用域都变成`local`, 需要手动在.js文件里设置 `css.classname` 生效。  
+需要引其他css文件的样式时， 用 `composing ` 特性。 例：  
+```
+.pullright{
+	composes: middle from './base.css';
+	float: right;
+}
+```
+引用 base.css文件中的 `middle` classname
+
 # Style Loader
 > Adds CSS to the DOM by injecting a  `<style>`  tag
+
+**注意：** add css 的意思是在html加载的时候，通过js自动生成`<style>` 添加到DOM中，不是直接修改html文件  
+用`style-loader` build后的js文件中有生成样式相关的方法，否则没有
 # Extract Text Plugin
 > Extract text from a bundle, or bundles, into a separate file.  
 
