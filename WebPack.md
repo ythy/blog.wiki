@@ -34,7 +34,9 @@ PostCSS is a tool for transforming styles with JS plugins. These plugins can lin
 > Adds CSS to the DOM by injecting a  `<style>`  tag
 
 **注意：** add css 的意思是在html加载的时候，通过js自动生成`<style>` 添加到DOM中，不是直接修改html文件  
-用`style-loader` build后的js文件中有生成样式相关的方法，否则没有
+用 `style-loader` build后的js文件中有生成样式相关的方法，否则没有  
+`style-loader/url` 需要和 `file-loader` 配合使用，不能和`css-loader`使用 
+
 # Extract Text Plugin
 > Extract text from a bundle, or bundles, into a separate file.  
 
