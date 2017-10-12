@@ -46,3 +46,42 @@ It moves all the required  *.css  modules in entry chunks into a separate CSS fi
 
 If you have multiple webpack entry points, they will all be included with  script  tags in the generated HTML.  
 If you have any CSS assets in webpack's output (for example, CSS extracted with the ExtractTextPlugin) then these will be included with  `<link>`  tags in the HTML head.
+# CommonsChunkPlugin
+The CommonsChunkPlugin is an opt-in feature that creates a separate file (known as a chunk), consisting of common modules shared between multiple entry points. By separating common modules from bundles, the resulting chunked file can be loaded once initially, and stored in cache for later use. This results in pagespeed optimizations as the browser can quickly serve the shared code from cache, rather than being forced to load a larger bundle whenever a new page is visited.  
+
+Examples:
+```
+new webpack.optimize.CommonsChunkPlugin({
+  name: "commons",
+  // (the commons chunk name)
+
+  filename: "commons.js",
+  // (the filename of the commons chunk)
+
+  // minChunks: 3,
+  // (Modules must be shared between 3 entries)
+
+  // chunks: ["pageA", "pageB"],
+  // (Only use these entries)
+})
+```
+
+Explicit vendor chunk:  Split your code into vendor and application.
+
+```
+entry: {
+  vendor: ["jquery", "other-lib"],
+  app: "./entry"
+},
+plugins: [
+  new webpack.optimize.CommonsChunkPlugin({
+    name: "vendor",
+    // filename: "vendor.js"
+    // (Give the chunk a different name)
+
+    minChunks: Infinity,
+    // (with more entries, this ensures that no other module goes into the vendor chunk)
+  })
+]
+```
+
