@@ -47,7 +47,7 @@
 * [[SQL练习|SQL练习]]
 * [[Android 模拟点击实例|Android-模拟点击]]
 * [[webpack plugin开发注意事项|webpack-plugins]]
-
+* [[Android 模拟键盘输入|Android-模拟键盘输入]]
 
 
 
