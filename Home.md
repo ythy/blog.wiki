@@ -30,6 +30,7 @@
 * `Map Constructor argument: new Map(iterable) ` IE 不支持
 * [[setTimeout常见问题|setTimeout]]
 * [[闭包理解|闭包理解]]
+* [[this 深入理解|js-this]]
 # TypeScript 
 * [[常见问题汇总|TypeScript---常见问题]] 
 * [[generic keyof T|TypeScript---:-keyof-T]] 
