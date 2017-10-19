@@ -9,6 +9,17 @@ use [compression-webpack-plugin](https://github.com/webpack-contrib/compression-
         })
 
 ```
+
+在 webpack-dev-server 中启用 gzip压缩：
+```
+    devServer: { 
+      compress: true,
+    },
+    output : {
+        filename : XX
+    }
+```
+
 the browser tells the server if it supports GZip, if it does, it sends the .gz version of the file, else it sends the text version. The browser decodes the file, and loads it into the html. All you see is the decoded version.    
 
 You don’t have to worry about GZIP browser support, as many have supported it for over 17 years.
