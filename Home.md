@@ -48,6 +48,6 @@
 * [[Android 模拟点击实例|Android-模拟点击]]
 * [[webpack plugin开发注意事项|webpack-plugins]]
 * [[Android 模拟键盘输入|Android-模拟键盘输入]]
-
+* [[web项目 gzip 优化资源|gzip]]
 
 
