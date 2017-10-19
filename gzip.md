@@ -11,4 +11,9 @@ use [compression-webpack-plugin](https://github.com/webpack-contrib/compression-
 ```
 the browser tells the server if it supports GZip, if it does, it sends the .gz version of the file, else it sends the text version. The browser decodes the file, and loads it into the html. All you see is the decoded version.    
 
-If the Server is sends the .gz version, but it is broken at the browser then the .gz file is not correctly made.
+You don’t have to worry about GZIP browser support, as many have supported it for over 17 years.
+* Internet Explorer 5.5+ (July 2000)
+* Opera 5+ (June 2000)
+* Firefox 0.9.5+ (October 2001)
+* Chrome (soon after launch in 2008)
+* Safari (soon after first launch in 2003)
