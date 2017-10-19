@@ -5,7 +5,7 @@ bad:
 Notification notification = new Notification(icon, message, when);
 ```
 
-right:
+right: `build` require API 16
 
 ```
 Notification notification = new Notification.Builder(context)
