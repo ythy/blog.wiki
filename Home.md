@@ -40,15 +40,17 @@
 * [[Auto resize image to fill box|Flex---Images-fill-box]]
 * [[AIR 横版打印|AIR--横版打印]]
 * [[XML操作|Flex---XML操作]]
+# Android
+* [[Android 模拟点击实例|Android-模拟点击]]
+* [[Android 模拟键盘输入|Android-模拟键盘输入]]
+* [[Android Notification|Android--Notification]]
 # Others
 * [[Git 操作|git]]
 * [[WebPack 汇总|WebPack]]
 * [[SVN 保留Log改名|SVN--改名]]
 * [[SQL练习|SQL练习]]
-* [[Android 模拟点击实例|Android-模拟点击]]
 * [[webpack plugin开发注意事项|webpack-plugins]]
-* [[Android 模拟键盘输入|Android-模拟键盘输入]]
 * [[web项目 gzip 优化资源|gzip]]
-* [[Android Notification|Android--Notification]]
+
 
 
