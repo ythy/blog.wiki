@@ -44,6 +44,7 @@
 * [[Android 模拟点击实例|Android-模拟点击]]
 * [[Android 模拟键盘输入|Android-模拟键盘输入]]
 * [[Android Notification|Android--Notification]]
+* [[Android 常驻Service|Android-常驻Service]]
 # Others
 * [[Git 操作|git]]
 * [[WebPack 汇总|WebPack]]
