@@ -19,3 +19,89 @@ To enable the debugger to work with a source map, you must:
 * source-map - A full SourceMap is emitted as a separate file. It adds a reference comment to the bundle so development tools know where to find it.  
 * hidden-source-map - Same as source-map, but doesn't add a reference comment to the bundle. Useful if you only want SourceMaps to map error stack traces from error reports, but don't want to expose your SourceMap for the browser development tools.
 * nosources-source-map - A SourceMap is created without the sourcesContent in it. It can be used to map stack traces on the client without exposing all of the source code. You can deploy the Source Map file to the webserver.
+### 3rd 
+* cheap-module-source-map - A SourceMap without column-mappings. SourceMaps from loaders are simplified to a single mapping per line.
+
+### 项目试验
+
+```
+index.ts
+
+50    const [ m, n ]:any[] = [ 1, null];
+51    const test = n.word;  //故意出错
+```
+
+#### devtool: 'eval'
+```
+index.ts:64 Uncaught TypeError: Cannot read property 'word' of null 
+
+61            var m = 1,
+62                n = null;
+
+64            var test = n.word;
+
+有column信息
+```
+#### devtool: 'eval-source-map'
+```
+index.ts?2e17:51 Uncaught TypeError: Cannot read property 'word' of null
+
+50    const [ m, n ]:any[] = [ 1, null];
+51    const test = n.word;
+
+有column信息
+```
+#### devtool: 'cheap-eval-source-map'
+```
+index.ts?f5f1:64 Uncaught TypeError: Cannot read property 'word' of null
+           
+61            var m = 1,
+62                n = null;
+
+64            var test = n.word;
+
+没有column信息
+```
+### devtool: 'cheap-module-eval-source-map' 
+```
+index.ts?2e17:51 Uncaught TypeError: Cannot read property 'word' of null
+    
+50    const [ m, n ]:any[] = [ 1, null];
+51    const test = n.word;
+
+没有column信息
+```
+### devtool: 'source-map'
+```
+index.ts:51 Uncaught TypeError: Cannot read property 'word' of null
+
+50    const [ m, n ]:any[] = [ 1, null];
+51    const test = n.word; 
+
+有column信息
+```
+### devtool: 'hidden-source-map'
+```
+safe-string.js:10 Uncaught TypeError: Cannot read property 'word' of null
+
+10    export default SafeString;
+
+```
+### devtool: 'nosources-source-map'
+```
+index.ts:51 Uncaught TypeError: Cannot read property 'word' of null
+
+没有源码
+```
+### devtool: 'cheap-module-source-map'
+```
+index.ts:51 Uncaught TypeError: Cannot read property 'word' of null
+
+50    const [ m, n ]:any[] = [ 1, null];
+51    const test = n.word;
+
+没有column信息
+``
+
+## 结论
+For development, use `cheap-module-eval-source-map`. For production, use `cheap-module-source-map`.
