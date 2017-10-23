@@ -105,3 +105,5 @@ index.ts:51 Uncaught TypeError: Cannot read property 'word' of null
 
 ## 结论
 For development, use `cheap-module-eval-source-map`. For production, use `cheap-module-source-map`.
+## 其他参考
+[Webpack devtool source map](http://cheng.logdown.com/posts/2016/03/25/679045)
