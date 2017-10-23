@@ -8,6 +8,8 @@ To enable the debugger to work with a source map, you must:
 //# sourceMappingURL=http://example.com/path/to/your/sourcemap.map
 ```
 
+以下 Development 模式下 source map不单独生成文件
+
 ### Development
 * eval - Each module is executed with `eval()` and `//@ sourceURL`. This is pretty fast. The main disadvantage is that it doesn't display line numbers correctly since it gets mapped to transpiled code instead of the original code (No Source Maps from Loaders).  
 * eval-source-map - Each module is executed with `eval()` and a SourceMap is added as a DataUrl to the `eval()`. Initially it is slow, but it provides fast rebuild speed and yields real files. Line numbers are correctly mapped since it gets mapped to the original code. It yields the best quality SourceMaps for development.  
