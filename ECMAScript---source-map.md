@@ -101,7 +101,7 @@ index.ts:51 Uncaught TypeError: Cannot read property 'word' of null
 51    const test = n.word;
 
 没有column信息
-``
+```
 
 ## 结论
 For development, use `cheap-module-eval-source-map`. For production, use `cheap-module-source-map`.
