@@ -93,17 +93,6 @@ index.ts:51 Uncaught TypeError: Cannot read property 'word' of null
 
 没有源码
 ```
-### devtool: 'cheap-module-source-map'
-```
-index.ts:51 Uncaught TypeError: Cannot read property 'word' of null
 
-50    const [ m, n ]:any[] = [ 1, null];
-51    const test = n.word;
-
-没有column信息
-```
-
-## 结论
-For development, use `cheap-module-eval-source-map`. For production, use `cheap-module-source-map`.
 ## 其他参考
 [Webpack devtool source map](http://cheng.logdown.com/posts/2016/03/25/679045)
