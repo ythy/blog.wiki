@@ -51,6 +51,7 @@
 * [[web项目 gzip 优化资源|gzip]]
 * [[WebPack source map|ECMAScript---source-map]]
 * [[Expose-Loader|WebPack-Expose-Loader]]
+* [[common-chunk 组合 vendor-chunk|WebPack-common-chunk-and-vendor-chunk]]
 # Others
 * [[Git 操作|git]]
 * [[SVN 保留Log改名|SVN--改名]]
