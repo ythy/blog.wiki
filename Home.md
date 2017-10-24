@@ -45,14 +45,13 @@
 * [[Android 模拟键盘输入|Android-模拟键盘输入]]
 * [[Android Notification|Android--Notification]]
 * [[Android 常驻Service|Android-常驻Service]]
-# Others
-* [[Git 操作|git]]
+# Webpack
 * [[WebPack 汇总|WebPack]]
-* [[SVN 保留Log改名|SVN--改名]]
-* [[SQL练习|SQL练习]]
 * [[webpack plugin开发注意事项|webpack-plugins]]
 * [[web项目 gzip 优化资源|gzip]]
 * [[WebPack source map|ECMAScript---source-map]]
-
-
+# Others
+* [[Git 操作|git]]
+* [[SVN 保留Log改名|SVN--改名]]
+* [[SQL练习|SQL练习]]
 
