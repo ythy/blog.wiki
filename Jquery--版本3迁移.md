@@ -102,9 +102,9 @@ allData["click-count"]; // 14
 #### Effects
 * Breaking change: `.show()`, `.hide()`, and `.toggle()` methods now respect more stylesheet changes   
  
-  If you have elements in a stylesheet that are set to `display: none` , the `.show()` method will no longer override that.  
+  ?? 待检讨 If you have elements in a stylesheet that are set to `display: none` , the `.show()` method will no longer override that.  
     
-  If you need an element to be hidden by default, the best way is to add a class name like “hidden” to the element and define that class to be `display: none` in a stylesheet. Then you can add or remove that class using jQuery’s `.addClass()` and `.removeClass()` methods to control visibility. Alternately, you can have a `.ready()` handler call `.hide()` on the elements before they are displayed on the page. Or, if you really must retain the stylesheet default, you can use `.css(“display”, “block”)` (or the appropriate display value) to override the stylesheet.
+  ?? 待检讨 If you need an element to be hidden by default, the best way is to add a class name like “hidden” to the element and define that class to be `display: none` in a stylesheet. Then you can add or remove that class using jQuery’s `.addClass()` and `.removeClass()` methods to control visibility. Alternately, you can have a `.ready()` handler call `.hide()` on the elements before they are displayed on the page. Or, if you really must retain the stylesheet default, you can use `.css(“display”, “block”)` (or the appropriate display value) to override the stylesheet.
   
 * Feature: Animations now use requestAnimationFrame  
   On platforms that support the `requestAnimationFrame` API, which is pretty much everywhere but IE9, jQuery will now use that API when performing animations. This should result in animations that are smoother and use less CPU time—and save battery as well on mobile devices. 
