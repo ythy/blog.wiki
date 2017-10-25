@@ -41,9 +41,6 @@ console.log("outside ready");
 ``` 
 * Breaking change: `jQuery.isNumeric()` and custom `.toString()`  
   The `jQuery.isNumeric()` method is intended to be used with primitive numbers and strings that can be coerced to finite numbers. In particular, it no longer tries to obtain numbers from objects that have a `.toString()` method.
-* Breaking change: Deprecated `.context` and `.selector` properties removed 
-* Breaking change: Deprecated `.size()` removed  
-  `.size()` is deprecated as of jQuery 1.8 and removed in jQuery 3.0 in favor of the `.length` property.
 * Breaking change: Return values on empty sets are undefined  
   With few exceptions, any value-returning jQuery methods should return undefined on an empty jQuery collection in keeping with our API guidelines.   
   * Dimensional methods: `.width()`, `.height()`, `.innerWidth()`, `.innerHeight()`, `.outerWidth()`, and `.outerHeight()`  
@@ -103,13 +100,12 @@ allData["click-count"]; // 14
 * Breaking change: `.outerWidth()` or `.outerHeight()` on window includes scrollbar width/height  
   `$(window).outerWidth()` method now returns the width including scrollbar width. This is equivalent to the DOM property `window.innerWidth`. The same applies for `.outerHeight()`.
 #### Effects
-* Breaking change: `.show()`, `.hide()`, and `.toggle()` methods now respect more stylesheet changes  
-  The code that jQuery uses to show and hide elements has been updated to focus on inline rather than computed styles, respecting stylesheet display values whenever possible for increased compatibility with responsive design techniques (in which active stylesheet rules can dynamically change upon device reorientation/window resize/etc.). As a result, disconnected elements are no longer considered hidden unless they have inline display: none, and therefore .toggle() will no longer differentiate them from connected elements as of jQuery 3.0.
-
-  Further, while .show() and similar calls will continue to force visibility of elements that are hidden by stylesheet rules, supporting this functionality slows down all show/hide operations and its use is not recommended. The determination of which display value to set in such cases has also been simplified, defaulting to "block" when body-level rules hide elements by type.
-
-  Any code expecting hidden elements to be reshown with their previous computed display styles, or disconnected elements to treated as hidden, should be reviewed. The team created a table of all the possibilities related to the display state and show/hide actions in order to minimize the setting of non-empty inline styles.
-
+* Breaking change: `.show()`, `.hide()`, and `.toggle()` methods now respect more stylesheet changes   
+ 
+  If you have elements in a stylesheet that are set to `display: none` , the `.show()` method will no longer override that.  
+    
+  If you need an element to be hidden by default, the best way is to add a class name like “hidden” to the element and define that class to be `display: none` in a stylesheet. Then you can add or remove that class using jQuery’s `.addClass()` and `.removeClass()` methods to control visibility. Alternately, you can have a `.ready()` handler call `.hide()` on the elements before they are displayed on the page. Or, if you really must retain the stylesheet default, you can use `.css(“display”, “block”)` (or the appropriate display value) to override the stylesheet.
+  
 * Feature: Animations now use requestAnimationFrame  
   On platforms that support the `requestAnimationFrame` API, which is pretty much everywhere but IE9, jQuery will now use that API when performing animations. This should result in animations that are smoother and use less CPU time—and save battery as well on mobile devices. 
 #### Event
@@ -119,3 +115,11 @@ allData["click-count"]; // 14
 * Breaking change: `.on("ready", fn)` removed
 * Deprecated: .bind() and .delegate()  
   Five years ago in jQuery 1.7 we introduced the `.on()` method for attaching event handlers. The older `.bind()`, `.unbind()`, `.delegate()` and `.undelegate()` methods are being deprecated as of 3.0, but are still present. The API documentation explains how to rewrite the calls using the `.on()` and `.off()` methods.
+
+#### Offset
+* Breaking change: Invalid input to the `.offset()` method  
+  When using the `.offset()` method, the first item in the jQuery collection must be a DOM element that has a DOM `getBoundingClientRect()` method. (All browsers supported by jQuery 3.0 have this API.) Any other input may result in jQuery throwing an error.
+#### Selector
+* Breaking change: Behavior of :hidden and :visible  
+  An element is considered now visible if it has a layout box returned from the DOM `getClientRects()` method, even if that box has a height and/or width of zero. This means that elements such as `<br />` or an empty `<span>` element that don't have height are considered to be visible. 
+  
