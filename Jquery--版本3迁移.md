@@ -104,7 +104,21 @@ allData["click-count"]; // 14
  
   ?? 待检讨 If you have elements in a stylesheet that are set to `display: none` , the `.show()` method will no longer override that.  
     
-  ?? 待检讨 If you need an element to be hidden by default, the best way is to add a class name like “hidden” to the element and define that class to be `display: none` in a stylesheet. Then you can add or remove that class using jQuery’s `.addClass()` and `.removeClass()` methods to control visibility. Alternately, you can have a `.ready()` handler call `.hide()` on the elements before they are displayed on the page. Or, if you really must retain the stylesheet default, you can use `.css(“display”, “block”)` (or the appropriate display value) to override the stylesheet.
+  ?? 待检讨 If you need an element to be hidden by default, the best way is to add a class name like “hidden” to the element and define that class to be `display: none` in a stylesheet. Then you can add or remove that class using jQuery’s `.addClass()` and `.removeClass()` methods to control visibility. Alternately, you can have a `.ready()` handler call `.hide()` on the elements before they are displayed on the page. Or, if you really must retain the stylesheet default, you can use `.css(“display”, “block”)` (or the appropriate display value) to override the stylesheet.  
+  结论：[CSS: try more simplified approach to show/hide methods](https://github.com/jquery/jquery/pull/2374#issue-84166978)  以上2段改善内容被恢复
+  As we discussed, we're going to be taking a different direction here and revert to the old behavior with a minor difference: only cache the display value if one exists inline that we did not put there ourselves.  
+```
+in 3.0 we have -
+
+/*case #1*/$("<div/>").show().appendTo("body")[0].style.display; // ""
+/*case #2*/$("<div/>").hide().appendTo("body")[0].style.display; // "none"
+
+Whereas before, in 2.x, we had -
+
+/*case #2*/$("<div/>").show().appendTo("body")[0].style.display; // "block"
+/*case #2*/$("<div/>").hide().appendTo("body")[0].style.display; // "none"
+
+```
   
 * Feature: Animations now use requestAnimationFrame  
   On platforms that support the `requestAnimationFrame` API, which is pretty much everywhere but IE9, jQuery will now use that API when performing animations. This should result in animations that are smoother and use less CPU time—and save battery as well on mobile devices. 
