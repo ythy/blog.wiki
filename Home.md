@@ -13,6 +13,7 @@
 * [[接收POP返回值|window.opener]]
 * [[标签属性值要用引号扩起|标签属性值要用引号]]
 * `import 'babel-polyfill';` 全局针对函数内起效， 函数外需要单独引用
+* **[[Jquery3.0 迁移|Jquery--版本3迁移]]**
 # CSS
 * `display: none` 不能正确测量高度
 * [[disable-the-hyperlink|disable-the-hyperlink]]
