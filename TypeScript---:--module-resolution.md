@@ -10,6 +10,13 @@
     }
 
 }
+
+找到模块后 declaration 使用不了的情况，需要自行增加 XXX.d.ts
+export * from "redux"
+export as namespace Redux
+
+把声明的接口通过命名空间Redux暴露出来
+
 ```
 
 以下参考自[官方](https://www.typescriptlang.org/docs/handbook/module-resolution.html)： 
