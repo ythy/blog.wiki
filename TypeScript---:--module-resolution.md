@@ -1,6 +1,16 @@
 `error TS2307: Cannot find module 'vue'.`
 
-**原因：Module Resolution 设置错误**  
+**原因：Module Resolution 设置错误**    
+处理方式：  
+```
+"compilerOptions": {
+    ...
+    "target": "esnext",  
+    "moduleResolution": "node",  //增加此处配置
+    }
+
+}
+```
 
 以下参考自[官方](https://www.typescriptlang.org/docs/handbook/module-resolution.html)： 
 
