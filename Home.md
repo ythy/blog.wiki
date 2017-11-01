@@ -40,6 +40,7 @@
 * [[‘cannot find module XXX’ 解决方式|TypeScript---:--module-resolution]]
 # React
 * [[React TypeScript 整合问题汇总|React-TS-整合问题]]
+* [[React findDOMNode() type |React-findDOMNode()]]
 # Flex 
 * [[wmode|Flash---wmode]]
 * [[Auto resize image to fill box|Flex---Images-fill-box]]
