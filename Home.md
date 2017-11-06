@@ -42,7 +42,8 @@
 # React
 * [[React TypeScript 整合问题汇总|React-TS-整合问题]]
 * [[React findDOMNode() type |React-findDOMNode()]]
-* JSX事件监听`event`类型为 `React.MouseEvent<HTMLButtonElement>`
+* `JSX`事件监听`event`类型为 `React.MouseEvent<HTMLButtonElement>`
+* `tsx`文件解析`object rest spread` 需要[bable插件](https://babeljs.io/docs/plugins/transform-object-rest-spread/)
 # Flex 
 * [[wmode|Flash---wmode]]
 * [[Auto resize image to fill box|Flex---Images-fill-box]]
