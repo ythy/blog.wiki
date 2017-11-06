@@ -42,6 +42,7 @@
 # React
 * [[React TypeScript 整合问题汇总|React-TS-整合问题]]
 * [[React findDOMNode() type |React-findDOMNode()]]
+* JSX事件监听`event`类型为 `React.MouseEvent<HTMLButtonElement>`
 # Flex 
 * [[wmode|Flash---wmode]]
 * [[Auto resize image to fill box|Flex---Images-fill-box]]
