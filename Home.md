@@ -40,6 +40,7 @@
 * [[‘cannot find module XXX’ 解决方式|TypeScript---:--module-resolution]]
 * [[Declare Keyword|TypeScript-Declare-Keyword]]
 * `sublime` 快捷键 `ctrl + b` 会编译所有`.ts/.tsx`文件
+* [[generic new函数声明方式|generic-new]]
 # React
 * [[React TypeScript 整合问题汇总|React-TS-整合问题]]
 * [[React findDOMNode() type |React-findDOMNode()]]
