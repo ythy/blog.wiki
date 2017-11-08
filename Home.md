@@ -68,4 +68,5 @@
 * [[Git 操作|git]]
 * [[SVN 保留Log改名|SVN--改名]]
 * [[SQL练习|SQL练习]]
+* sublime设置indent: `"tab_size": 2,`
 
