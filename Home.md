@@ -70,4 +70,5 @@
 * [[SQL练习|SQL练习]]
 * sublime设置indent: `"tab_size": 2,`
 * [[Sublime Column Selection|Sublime-Column-Selection]]
+* [[Sublime shotcuts|Sublime--shotcuts]]
 
