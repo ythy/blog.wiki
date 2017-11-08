@@ -69,4 +69,5 @@
 * [[SVN 保留Log改名|SVN--改名]]
 * [[SQL练习|SQL练习]]
 * sublime设置indent: `"tab_size": 2,`
+* [[Sublime Column Selection|Sublime-Column-Selection]]
 
