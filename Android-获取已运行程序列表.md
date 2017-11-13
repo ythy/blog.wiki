@@ -50,24 +50,34 @@
 Intent intent = new Intent(android.provider.Settings.ACTION_USAGE_ACCESS_SETTINGS);
 startActivity(intent);
 ```
+注意事项：  
+* 此方法获取的程序列表，需要自行根据`UsageStats.getLastTimeStamp` 进行排序
+* `getLaunchIntentForPackage` 此方法会返回null, 需要做判断。原因：  
+ > The current implementation will look for a main activity in the category {@link Intent#CATEGORY_LEANBACK_LAUNCHER}, or return null if no main leanback activities are found.
 
 代码： 
 
 ```
         final long currentTime = System.currentTimeMillis(); // Get current time in milliseconds
         final Calendar cal = Calendar.getInstance();
-        cal.add(Calendar.HOUR, -48); // Set year to beginning of desired period.
+        cal.add(Calendar.HOUR, -1); // Set year to beginning of desired period.
         final long beginTime = cal.getTimeInMillis(); // Get begin time in milliseconds
 
         final UsageStatsManager usageStatsManager = (UsageStatsManager) getSystemService(Context.USAGE_STATS_SERVICE);
-        final List<UsageStats> queryUsageStats = usageStatsManager.queryUsageStats(UsageStatsManager.INTERVAL_YEARLY, beginTime, currentTime);
+        final List<UsageStats> queryUsageStats = usageStatsManager.queryUsageStats(UsageStatsManager.INTERVAL_BEST, beginTime, currentTime);
+        Collections.sort(queryUsageStats, new Comparator<UsageStats>() {
+            @Override
+            public int compare(UsageStats o1, UsageStats o2) {
+                return (int) (o2.getLastTimeStamp() - o1.getLastTimeStamp());
+            };
+        });
+
         llTaskBar.removeAllViews();
         ImageButton ivIcon;
         for (final UsageStats us : queryUsageStats) {
             final PackageManager pm = this.getPackageManager();
             try {
-                PackageInfo pInfo =  pm.getPackageInfo(us.getPackageName(), PackageManager.GET_ACTIVITIES);
-
+                //PackageInfo pInfo =  pm.getPackageInfo(us.getPackageName(), 0);
                 ivIcon = new ImageButton(this);
                 ivIcon.setImageDrawable(pm.getApplicationIcon(us.getPackageName()));
                 ivIcon.setFocusable(true);
@@ -75,20 +85,20 @@ startActivity(intent);
                 ivIcon.setEnabled(true);
                 ivIcon.setScaleType(ImageView.ScaleType.CENTER);
                 ivIcon.setLayoutParams(new LinearLayout.LayoutParams(dip2px(60), dip2px(60)));
-                ivIcon.setOnClickListener(new View.OnClickListener() {
-                    @Override
-                    public void onClick(View v) {
-                        Intent intent = pm.getLaunchIntentForPackage(us.getPackageName());
-                        if(intent != null){
-                            startActivity(intent);
+                final Intent ivIntent = pm.getLaunchIntentForPackage(us.getPackageName());
+                if(ivIntent != null){
+                    ivIcon.setOnClickListener(new View.OnClickListener() {
+                        @Override
+                        public void onClick(View v) {
+                            startActivity(ivIntent);
                             onBack();
                         }
-                    }
-                });
-                llTaskBar.addView(ivIcon);
+                    });
+                    llTaskBar.addView(ivIcon);
+                }
             } catch (PackageManager.NameNotFoundException e) {
                 e.printStackTrace();
             }
-        }
 
+        }
 ```
