@@ -53,7 +53,9 @@ startActivity(intent);
 注意事项：  
 * 此方法获取的程序列表，需要自行根据`UsageStats.getLastTimeStamp` 进行排序
 * `getLaunchIntentForPackage` 此方法会返回null, 需要做判断。原因：  
- > The current implementation will look for a main activity in the category {@link Intent#CATEGORY_LEANBACK_LAUNCHER}, or return null if no main leanback activities are found.
+ > The current implementation will look for a main activity in the category {@link Intent#CATEGORY_LEANBACK_LAUNCHER}, or return null if no main leanback activities are found. 
+
+* `queryUsageStats`方法耗时，需要起新线程处理，不要占用UI线程
 
 代码： 
 
