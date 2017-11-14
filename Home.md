@@ -62,6 +62,7 @@
 * [[getWidth() return 0|Android-getWidth=0]]
 * [[setLayoutParams 注意事项 |Android-setLayoutParams]]
 * [[Android 获取已运行程序列表|Android-获取已运行程序列表]]
+* [[getApplicationContext() 导致异常|Android-Context]]
 # Webpack
 * [[WebPack 汇总|WebPack]]
 * [[webpack plugin开发注意事项|webpack-plugins]]
