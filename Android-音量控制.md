@@ -27,6 +27,7 @@
 注意事项： `audioManager.setStreamVolume()` type按音量类别设置.  
 * 媒体音量： `AudioManager.STREAM_MUSIC`
 * 铃声音量： `AudioManager.STREAM_RING`  
+
 所有配置： 
 ```
 this.setVolumeControlStream(AudioManager.STREAM_MUSIC);
