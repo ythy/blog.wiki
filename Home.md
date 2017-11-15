@@ -64,6 +64,7 @@
 * [[Android 获取已运行程序列表|Android-获取已运行程序列表]]
 * [[getApplicationContext() 导致异常|Android-Context]]
 * [[音量控制|Android-音量控制]]
+* [[Android Studio EGL_BAD_MATCH错误|Android--EGL_BAD_MATCH]]
 # Webpack
 * [[WebPack 汇总|WebPack]]
 * [[webpack plugin开发注意事项|webpack-plugins]]
