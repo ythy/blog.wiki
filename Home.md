@@ -67,6 +67,7 @@
 * [[Android Studio EGL_BAD_MATCH错误|Android--EGL_BAD_MATCH]]
 * [[android:noHistory 用法|Android-android:noHistory]]
 * [[onActivityResult() 不触发的原因|Android-onActivityResult-not-triggered]]
+* [[Android 5以上 免Root截屏|Android-免Root截屏]]
 # Webpack
 * [[WebPack 汇总|WebPack]]
 * [[webpack plugin开发注意事项|webpack-plugins]]
