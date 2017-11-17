@@ -71,4 +71,4 @@ LOGTAG Androidyue onReceive intent= Intent { act=android.intent.action.MEDIA_SCA
 So in the sending broadcast, your action is right, your data schema OK, your data path not null;but your path `/sdcard/1390136305831_add.png` does not startswith the externalStoragePath `/mnt/sdcard/` And so the scan file is actually not called. In conclusion your hardcoding path results in the failure. 
 
 
-(原文链接)[http://droidyue.com/blog/2014/01/19/scan-media-files-in-android/]
+[原文链接](http://droidyue.com/blog/2014/01/19/scan-media-files-in-android/)
