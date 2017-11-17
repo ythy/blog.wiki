@@ -81,5 +81,5 @@
 * sublime设置indent: `"tab_size": 2,`
 * [[Sublime Column Selection|Sublime-Column-Selection]]
 * [[Sublime shotcuts|Sublime--shotcuts]]
-* [[& 0xFF 运算详解|Java-&-0xFF]]
+* [[& 0xFF 运算详解|Java-与运算-0xFF]]
 
