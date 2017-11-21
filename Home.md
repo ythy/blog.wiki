@@ -69,6 +69,7 @@
 * [[onActivityResult() 不触发的原因|Android-onActivityResult-not-triggered]]
 * [[Android 5以上 免Root截屏|Android-免Root截屏]]
 * [[How To Scan A Created File|Android-Scan-Media-Files]]
+* [[Android 手电筒小程序|Android 手电筒小程序]]
 # Webpack
 * [[WebPack 汇总|WebPack]]
 * [[webpack plugin开发注意事项|webpack-plugins]]
