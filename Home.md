@@ -33,6 +33,7 @@
 * [[setTimeout常见问题|setTimeout]]
 * [[闭包理解|闭包理解]]
 * [[this 深入理解|js-this]]
+* 日期初始化格式 `new Date('1995-12-17T03:24:00');` IE需要`T`间隔
 # TypeScript 
 * [[常见问题汇总|TypeScript---常见问题]] 
 * [[generic keyof T|TypeScript---:-keyof-T]] 
