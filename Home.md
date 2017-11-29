@@ -24,6 +24,7 @@
 * [[white-space用法|white-space-property]]
 * [[text-transform用法|text-transform]]
 * [[Inline Style说明|CSS-Inline-Style]]
+* 背景透明： `background-color: transparent;`
 # ECMAScript
 * [[promise chains 项目应用|ECMAScript---Promise-chains]] 
 * [[Array Sort|ECMAScript---Array-Sort]]
