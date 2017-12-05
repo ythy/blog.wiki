@@ -26,6 +26,7 @@
 * [[Inline Style说明|CSS-Inline-Style]]
 * 背景透明： `background-color: transparent;`
 * `height:100%` 有效的条件：所有的父容器~`body`都设置高度
+* 屏蔽鼠标事件冒泡 `pointer-events: none;`
 # ECMAScript
 * [[promise chains 项目应用|ECMAScript---Promise-chains]] 
 * [[Array Sort|ECMAScript---Array-Sort]]
