@@ -92,3 +92,17 @@ ClassDecoratorParams(2, 'b') called on:  function ClassDecoratorParamsExample() 
 ClassDecoratorParams(1, 'a') called on:  function ClassDecoratorParamsExample() {
  }
 ```
+实例：
+```
+function initServer(server?: string) {
+  return function(
+    target: Function // The class the decorator is declared on
+  ) {
+    if (server)
+      config.SERVER_URL = server;
+    else
+      config.SERVER_URL = `${util.getServerUrl()}servlet/`;
+  }
+}
+
+```
