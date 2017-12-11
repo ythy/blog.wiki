@@ -41,3 +41,6 @@ Setting it to 0 prevents collapsing beyond their minimum widths (usually restric
 ### flex-basis
 设置元素初始宽度
 When you set conflicting `width` and `flex-basis`, `flex-basis` is used. Actually, the only time width is used is when flex-basis is set to auto, which is default. Set it to whatever and it will apply. 
+
+### conclusion
+实际应用当中 `flex: 1` 的容器如果不设置 `overflow: hiddwn`的话 容器子元素过宽或者过高，容器实际宽度或高度是会按子元素伸缩的
