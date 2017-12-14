@@ -63,6 +63,7 @@
 * [[Auto resize image to fill box|Flex---Images-fill-box]]
 * [[AIR 横版打印|AIR--横版打印]]
 * [[XML操作|Flex---XML操作]]
+* `parseInt('11001001',2)` 方法是无符号操作
 # Android
 * [[Android 模拟点击实例|Android-模拟点击]]
 * [[Android 模拟键盘输入|Android-模拟键盘输入]]
