@@ -45,3 +45,5 @@ is equivalent
 ### conclusion
 1. `[Bindable] XXX`  元数据标签定义了 `XXX` 是可绑定的 即 `XXX` 的值发生变化时 会派发事件`eventB`
 2. `BindingUtils` 或者 `text={XXX}` 会增加针对`eventB`的事件监听， 处理目标值相应的更新
+### 参考资料
+[官方文档](https://help.adobe.com/en_US/flex/using/WS2db454920e96a9e51e63e3d11c0bf69084-7cc5.html)
