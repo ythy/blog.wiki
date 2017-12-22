@@ -59,6 +59,7 @@
 * [[component typescript declaration|React--组件TS声明]]
 * `div props` 接口声明格式为 `interface MyProps extends React.HTMLAttributes<HTMLDivElement>`
 * [[Refs Must Have Owner错误处理|React--ERROR:-Refs-Must-Have-Owner]]
+* 采用`react-router`后 `static` 页面跳转间变量全局共享, 需要手动清除
 # Flex 
 * [[wmode|Flash---wmode]]
 * [[Auto resize image to fill box|Flex---Images-fill-box]]
