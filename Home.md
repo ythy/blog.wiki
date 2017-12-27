@@ -41,8 +41,7 @@
 * 日期初始化格式 `new Date('1995-12-17T03:24:00');` IE需要`T`间隔
 * `elem.ontouchstart=callback` 无效时，用`elem.addEventListener('touchstart', callback)`
 * `new date('2011-01-01T10:11:30Z')` 格式化在chrome浏览器会加时区换算 比实际多8小时
-* For `key-related` events, `which` relates to the key that has been pressed.
-  returns the same value as the event's `keyCode` property
+* For `key-related` events, `which` relates to the key that has been pressed.returns the same value as the event's `keyCode` property
 # TypeScript 
 * [[常见问题汇总|TypeScript---常见问题]] 
 * [[generic keyof T|TypeScript---:-keyof-T]] 
@@ -52,6 +51,7 @@
 * `sublime` 快捷键 `ctrl + b` 会编译所有`.ts/.tsx`文件
 * [[generic new函数声明方式|generic-new]]
 * [[Decorators|TypeScript--Decorators]]
+* [[T in Function|TypeScript---:--T-in-Function]]
 # React
 * [[React TypeScript 整合问题汇总|React-TS-整合问题]]
 * [[React findDOMNode() type |React-findDOMNode()]]
