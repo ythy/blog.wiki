@@ -63,6 +63,7 @@
 * [[Refs Must Have Owner错误处理|React--ERROR:-Refs-Must-Have-Owner]]
 * 采用`react-router`后 `static` 页面跳转间变量全局共享, 需要手动清除
 * 引用的控件上调用原生属性/方法， 控件最外层内一定要加上`{...this.props}`, 否则无效
+* [[单元测试|React-UnitTest]]
 # Flex 
 * [[wmode|Flash---wmode]]
 * [[Auto resize image to fill box|Flex---Images-fill-box]]
