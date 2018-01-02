@@ -84,5 +84,9 @@ The main uses of the `updateDisplayList()` method are the following:
 2. To draw any visual elements necessary for the component.  
   Components support many types of visual elements such as skins, styles, and borders. Within the `updateDisplayList()` method, you can add these visual elements, use the Flash drawing APIs, and perform additional control over the visual display of your component. 
 
+## **`setActualSize()`**
+This method exists because if parent would set `width` and `height` on children directly, they would immediately turn into fixed size children, and they won't be measured anymore.  
+ 
+Using this method, only the rendering size is being changed - not the (explicit) width and height but _width and _height - meaning if for some reason the container resizes again, the children will be resized by given rules (percentage of the parent, expanding to child component's children size etc.)
 
 
