@@ -89,4 +89,10 @@ This method exists because if parent would set `width` and `height` on children 
  
 Using this method, only the rendering size is being changed - not the (explicit) width and height but _width and _height - meaning if for some reason the container resizes again, the children will be resized by given rules (percentage of the parent, expanding to child component's children size etc.)
 
+## 方法及层级执行顺序
+1. `constructor` 由父->子
+2. `commitProperties()`  由父->子
+3. `measure()`  由子->父
+4. `updateDisplayList()`  由父->子
+
 
