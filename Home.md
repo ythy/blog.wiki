@@ -72,6 +72,7 @@
 * `parseInt('11001001',2)` 方法是无符号操作
 * [[Bindable 解析|Flex-bindable]]
 * [[metadata event解析|flex-metadata-event]]
+* [[控件基础|Flex-Component-Basic]]
 # Android
 * [[Android 模拟点击实例|Android-模拟点击]]
 * [[Android 模拟键盘输入|Android-模拟键盘输入]]
