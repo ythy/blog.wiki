@@ -12,3 +12,13 @@ svnlook的选项是全局的，就像svn和svnadmin；然而，大多数选项�
   `findstr /r "icq msn" 123.txt`  
   在123.txt中查找包含有 “icq”或“msn”的行，**查找的多个字符串间用空格隔格开**。
 * /C:string 使用指定字符串作为文字搜索字符串。
+### 是否包含字符串
+```
+set EXISTS_FLAG=false  
+echo %JAVA_OPTS%|find "Xdebug">nul&&set EXISTS_FLAG=true  
+if "%EXISTS_FLAG%"=="true" (  
+    echo 1  
+) else (  
+    echo 2  
+) 
+```
