@@ -45,4 +45,5 @@ for /f "tokens=2,* delims= " %%i in (a.txt) do ( echo %%i %%j )
 ### set
 `set flag="A"` `flag`的值为"A" 包含双引号  
 `set flag ="A"` `flag空格`的值为"A" `flag`是没有值的  
-`"A"` 和 `A` 是2个不同的值 
+`"A"` 和 `A` 是2个不同的值   
+set的值在if/for `()`内不生效 `()`外生效
