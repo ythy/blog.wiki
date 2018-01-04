@@ -24,3 +24,23 @@ if "%EXISTS_FLAG%"=="true" (
 ```
 ### %ERRORLEVEL%
 ERRORLEVEL，正常执行为0，执行出错>0
+
+### for
+```
+FOR /F ["options"] %%i IN (file) DO command
+FOR /F ["options"] %%i IN ("string") DO command
+FOR /F ["options"] %%i IN ('command') DO command
+```
+> 主要用来处理文件和一些命令的输出结果。
+* file代表一个或多个文件
+* string 代表字符串
+* command代表命令
+```
+for /f "tokens=2,* delims= " %%i in (a.txt) do ( echo %%i %%j )
+```
+以上例子 每行以空格作为分割符，输出第2列和剩余列，可以是区间， 2-6 代表第2至6列
+* delims 用来告诉for每一行应该拿什么作为分隔符，默认的分隔符是空格和tab键  
+  **因此 当循环后的每一行里面包含空格时，`for /f %%i in (a.txt) do echo %%i`只能输出空格前的字符**
+* tokens 当通过delims将每一行分为更小的元素时，由它来控制要取哪一个或哪几个
+
+
