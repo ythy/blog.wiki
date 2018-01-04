@@ -22,3 +22,5 @@ if "%EXISTS_FLAG%"=="true" (
     echo 2  
 ) 
 ```
+### %ERRORLEVEL%
+ERRORLEVEL，正常执行为0，执行出错>0
