@@ -49,3 +49,19 @@ for /f "tokens=2,* delims= " %%i in (a.txt) do ( echo %%i %%j )
 `set flag ="A"` `flag空格`的值为"A" `flag`是没有值的  
 `"A"` 和 `A` 是2个不同的值   
 set的值在if/for `()`内不生效 `()`外生效
+### 文件操作
+#### rd 删除文件夹  
+/s参数表示删除该文件夹及其下面的子目录和文件  
+/q参数表示，不需要确认
+#### md 创建文件夹
+`if not exist "C:\VTS\" mkdir C:\VTS`
+### 字符串操作
+#### 截取字符串
+`%string:~%start%,%len%%`
+```
+C:\Users\John>set string=Abc_123
+C:\Users\John>echo %string%
+Abc_123
+C:\Users\John>echo %string:~4,3%
+123
+``` 
