@@ -42,5 +42,7 @@ for /f "tokens=2,* delims= " %%i in (a.txt) do ( echo %%i %%j )
 * delims 用来告诉for每一行应该拿什么作为分隔符，默认的分隔符是空格和tab键  
   **因此 当循环后的每一行里面包含空格时，`for /f %%i in (a.txt) do echo %%i`只能输出空格前的字符**
 * tokens 当通过delims将每一行分为更小的元素时，由它来控制要取哪一个或哪几个
-
-
+### set
+`set flag="A"` `flag`的值为"A" 包含双引号  
+`set flag ="A"` `flag空格`的值为"A" `flag`是没有值的  
+`"A"` 和 `A` 是2个不同的值 
