@@ -6,6 +6,8 @@ svnlook的选项是全局的，就像svn和svnadmin；然而，大多数选项�
 * --revision (-r) 指定要进行检查的特定修订版本。
 * --transaction (-t) 指定一个希望检查的特定事物ID。
 
+svnlook cat 导出提交的文件:  `svnlook cat -t $TXN $REPOS $FILE > %filePath%`   注意 3个参数都要传
+
 ### findstr
 * /I 指定搜索不分大小写。  
 * /R 将搜索字符串作为正则表达式使用。   
