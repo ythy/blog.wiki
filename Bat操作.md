@@ -54,7 +54,8 @@ set的值在if/for `()`内不生效 `()`外生效
 /s参数表示删除该文件夹及其下面的子目录和文件  
 /q参数表示，不需要确认
 #### md 创建文件夹
-`if not exist "C:\VTS\" mkdir C:\VTS`
+`if not exist "C:\VTS\" mkdir C:\VTS`  
+/p  --parents 一次创建多级目录
 ### 字符串操作
 #### 截取字符串
 `%string:~%start%,%len%%`
