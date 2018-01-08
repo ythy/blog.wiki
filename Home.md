@@ -1,12 +1,12 @@
 # Jquery  
-* [[target vs currentTarget|Jquery---target-vs-currentTarget]] * [[width vs innerWidth etc. |Jquery---width]]
+* [[target vs currentTarget|Jquery---target-vs-currentTarget]] 
+* [[check if an element is hidden|jquery---:visible]]
+* [[width vs innerWidth etc. |Jquery---width]]
 * [[父容器高度为0常见情况|Jquery---父容器高度0]]
 * [[选择器常见问题|Jquery---选择器]]
 * `window.open` 不能隐藏地址栏
 * [Datepicker](https://github.com/fengyuanchen/datepicker) 控件不能引用src文件夹下的CSS 
 * _:selected_ Selector `$( "select option:selected" )` 
-* [[check if an element is hidden|jquery---:visible]]
-
 * [[重复监听BUG|Jquery---重复监听]]
 * [[radio操作|Jquery---radio]]
 * [[.prop() vs .attr()|.prop()-vs-.attr()]]
