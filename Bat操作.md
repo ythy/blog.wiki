@@ -65,3 +65,8 @@ Abc_123
 C:\Users\John>echo %string:~4,3%
 123
 ``` 
+### 时间戳
+```
+set timestamp=%date:~0,10%%time%
+echo %timestamp%
+```
