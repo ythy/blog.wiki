@@ -102,3 +102,24 @@ Variable expansion means replacing a variable (e.g. `%windir%`) with its value `
 For simple commands this will make no noticable difference, but with loop commands like FOR, compound or bracketed expressions **delayed expansion will allow you to always see the current value of the variable.**  
 
 When delayed expansion is in effect, variables can be immediately read using `!variable_name!` you can still read and use `%variable_name%` but that will continue to show the initial value (expanded at the beginning of the line).
+### call
+Call one batch program from another, or call a subroutine.  
+#### CALL a second batch file
+The CALL command will launch a new batch file context along with any specified parameters. When the end of the second batch file is reached (or if EXIT is used), control will return to just after the initial CALL statement.  
+In many cases you will also want to use `SETLOCAL` and `ENDLOCAL` to keep variables in different batch files completely separate, this will avoid any potential problems if two scripts use the same variable name.   
+#### CALL a subroutine (:label) 
+The CALL command will pass control to the statement after the label specified along with any specified parameters. To exit the subroutine specify `GOTO:eof` this will transfer control to the end of the current subroutine. 
+
+A label is defined by a single colon followed by a name. This is the basis of a batch file function. 
+```
+ CALL :sub_display 123
+ CALL :sub_display 456
+ ECHO All Done
+ GOTO :eof
+
+ :sub_display
+ ECHO The result is %1
+ EXIT /B
+```
+At the end of the subroutine an `EXIT /B` will return to the position where you used CALL 
+ (GOTO :eof can also be used for this)
