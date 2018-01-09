@@ -76,3 +76,19 @@ echo %timestamp%
 copy a:\*.* b:\*.*
 ```
 `@echo off` would prevent `"C:\>copy a:\*.* b:\*.*"` from being shown, while `>nul` would suppress its output (which would be either "X files copied successfully" or an error message).
+### lastIndexof
+```
+@echo off
+setlocal enableDelayedExpansion 
+
+set S=/name1/name2/name3
+set I=0
+set L=-1
+:l
+if "!S:~%I%,1!"=="" goto ld
+if "!S:~%I%,1!"=="/" set L=%I%
+set /a I+=1
+goto l
+:ld
+echo !S:~0,%L%!
+```
