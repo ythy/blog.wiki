@@ -92,3 +92,13 @@ goto l
 :ld
 echo !S:~0,%L%!
 ```
+### EnableDelayedExpansion
+Delayed Expansion will cause variables within a batch file to be expanded at execution time rather than at parse time, this option is turned on with the `SETLOCAL EnableDelayedExpansion` command.  
+
+Variable expansion means replacing a variable (e.g. `%windir%`) with its value `C:\WINDOWS`
+* By default expansion will happen just once, before each line is executed. 
+* The !delayed! expansion is performed each time the line is executed, or for each loop in a FOR looping command.  
+
+For simple commands this will make no noticable difference, but with loop commands like FOR, compound or bracketed expressions **delayed expansion will allow you to always see the current value of the variable.**  
+
+When delayed expansion is in effect, variables can be immediately read using `!variable_name!` you can still read and use `%variable_name%` but that will continue to show the initial value (expanded at the beginning of the line).
