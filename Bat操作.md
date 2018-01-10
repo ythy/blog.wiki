@@ -25,8 +25,8 @@ if "%EXISTS_FLAG%"=="true" (
 ) 
 ```
 ### %ERRORLEVEL%
-ERRORLEVEL，正常执行为0，执行出错>0
-
+ERRORLEVEL，正常执行为0，执行出错>0  
+**在()内返回的errorlevel 通过%errorlevel%取不到 需要!errorlevel!获取**
 ### for
 ```
 FOR /F ["options"] %%i IN (file) DO command
