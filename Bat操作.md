@@ -132,3 +132,14 @@ Starts localization of environment variables in a batch file. Localization conti
 1. 参数是可选的，有没有参数都会启动变量本地化
 2. enableextensions 启用命令行扩展 包括一些类似`set`的命令能否使用
 
+### IF statements 
+IF statements do not support logical operators. You can implement a logical OR as below:
+```
+set result=false
+if %a% == 1 set result=true
+if %b% == 1 set result=true
+if "%result%" == "true" (
+    do something
+)
+
+```
