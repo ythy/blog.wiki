@@ -123,3 +123,11 @@ A label is defined by a single colon followed by a name. This is the basis of a 
 ```
 At the end of the subroutine an `EXIT /B` will return to the position where you used CALL 
  (GOTO :eof can also be used for this)
+### Setlocal 
+Starts localization of environment variables in a batch file. Localization continues until a matching endlocal command is encountered or the end of the batch file is reached.  
+#### Syntax  
+`setlocal {enableextensions | disableextensions} {enabledelayedexpansion | disabledelayedexpansion}`  
+#### conclusion
+1. 参数是可选的，有没有参数都会启动变量本地化
+2. enableextensions 启用命令行扩展 包括一些类似`set`的命令能否使用
+
