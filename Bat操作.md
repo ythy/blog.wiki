@@ -47,8 +47,9 @@ for /f "tokens=2,* delims= " %%i in (a.txt) do ( echo %%i %%j )
 ### set
 `set flag="A"` `flag`的值为"A" 包含双引号  
 `set flag ="A"` `flag空格`的值为"A" `flag`是没有值的  
-`"A"` 和 `A` 是2个不同的值   
-set的值在if/for `()`内不生效 `()`外生效
+`"A"` 和 `A` 是2个不同的值     
+**When using parenthesis the CMD shell will expand [read] all the variables at the beginning of the code block and use those values even if the variables value has just been changed. Turning on DelayedExpansion will force the shell to read variables at the start of every line.**  
+
 ### 文件操作
 #### rd 删除文件夹  
 /s参数表示删除该文件夹及其下面的子目录和文件  
