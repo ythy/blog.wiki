@@ -112,3 +112,4 @@
 * [[SVN pre-commit |SVN-pre-commit-hook]]
 * [[Sublime indent two spaces per tab|Sublime-indent-two-spaces]]
 * [[.bat >重定向详解|Bat-重定向]]
+* [[.bat文件名用系统命令导致的BUG|Bat-文件名用系统命令导致的BUG]]
