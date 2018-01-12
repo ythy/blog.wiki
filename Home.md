@@ -113,3 +113,4 @@
 * [[Sublime indent two spaces per tab|Sublime-indent-two-spaces]]
 * [[.bat >重定向详解|Bat-重定向]]
 * [[.bat文件名用系统命令导致的BUG|Bat-文件名用系统命令导致的BUG]]
+* .bat `( set m=true )` 加上括号的话 会将`m`设置为`"true "` 加上括号前的所有空格
