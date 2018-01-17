@@ -1,6 +1,19 @@
+### Garbage Collector
+The garbage collector is a behind-scenes process that is responsible for deallocating the memory used objects that are no longer in use by the application.it no longer has any references to it from other active objects.  
+#### Reference counting:
+When you create a reference to an object its reference count is incremented.When you delete a reference,its reference count is decremented.If the reference count of an object reaches Zero,it is marked for deletion by the garbage collector.  
+fatal pro:circular referencing.
+#### Mark Sweeping:	
+The player starts at the root node of your application and walks through every reference on it,marking each object it finds.It then iterates through each of the marked objects,marking their children.It continues this process,it can safely deallocated.  
+flaw:costly.
+#### Deferred GC and Indeterminacy
+Objects will not be removed immediately when all active references are deleted,instead they will be removed at some indeterminate time in the future(from a developer standpoint).The GC uses a set of heuristics that look at RAM allocation and the size of the memory stack(among other things) to determine when to run.As a developer,you must also be aware that inactive objects will continue to execute indefinitely(until the GC deallocated it),so code will keep running,sounds will keep playing,loads will keep happening,events will keep firing,etc.
+
+### GC
 In Flash 10, there is a `System.gc()` method you can call (but please don't, see above) - keep in mind `System.gc()` only works in the debugging version of Flash player 10+.   
 In Flash 9, there is an unsupported way to force it via an odd LocalConnection command, but it may not work in all versions. 
 ### Weak References
+> A weak reference is one that is not counted by the Garbage Collector(ie.it is not counted in reference counting,  and it is not followed for mark sweeping).
 
 weak references are only supported in two contexts. The first is event listeners, which is great because event listeners are one of the most common references that cause problems with garbage collection. I strongly recommend always using weak references with listeners by passing true as the fifth parameter of your addEventListener calls:  
 ```
