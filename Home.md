@@ -75,6 +75,7 @@
 * [[控件基础|Flex-Component-Basic]]
 * [[控件测量基础|Flex-measure深入]]
 * [[垃圾回收|Flex-GC]]
+* [[debug|Flash-debug]]
 # Android
 * [[Android 模拟点击实例|Android-模拟点击]]
 * [[Android 模拟键盘输入|Android-模拟键盘输入]]
