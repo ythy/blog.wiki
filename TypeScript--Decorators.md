@@ -87,7 +87,7 @@ var C = (function () {
 
 ## Property Decorator
 Example:
-```
+```js
 function PropertyDecorator(
     target: Object, // The prototype of the class
     propertyKey: string | symbol // The name of the property
@@ -104,7 +104,14 @@ class PropertyDecoratorExample {
 `console:   PropertyDecorator called on:  {} name`
 
 实例：
-```
+```js
+function method(server: string) { 
+  return function(target: any, propertyKey: string) {
+    target[propertyKey] = {
+      server, method: getMethodName(propertyKey)
+    }
+  }
+}
 
 function formatUtilServlet(target: any, propertyKey: string) {
   target[propertyKey] = {
@@ -115,7 +122,9 @@ function formatUtilServlet(target: any, propertyKey: string) {
 class ServletUtilKey {
   @formatUtilServlet static GetCurrentTimeMillis: UMethod;
 }
-
+class ServletUtilKey {
+  @method(ServerletKey.LBServletUtil) static GetCurrentTimeMillis: UMethod;
+}
 ```
 ## Method Decorator
 ```
