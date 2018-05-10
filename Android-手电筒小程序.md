@@ -4,7 +4,7 @@
 
 ## 开发步骤
 1. 需要增加权限，用于手电筒
-```
+```xml
     <!-- 打开Camera的权限 -->
     <uses-permission android:name="android.permission.CAMERA" />
     <uses-feature android:name="android.hardware.camera" />
@@ -14,7 +14,7 @@
     <uses-permission android:name="android.permission.FLASHLIGHT" />
 ```
 2. 桌面小程序 增加 receiver配置  
-```
+```xml
         <receiver
             android:name="com.mx.easytouch.receiver.TorchWidgetProvider"  //更新小程序文件 继承 AppWidgetProvider
             android:icon="@drawable/flash_on"          //小程序一览中的图标
@@ -34,8 +34,8 @@
 ```
 
 3. 桌面小程序布局  分2部分
-```
-第一部分 @xml/torch_appwidget_info
+```xml
+//第一部分 @xml/torch_appwidget_info
 
 <?xml version="1.0" encoding="utf-8"?>
 <appwidget-provider 
@@ -47,7 +47,7 @@
     android:initialLayout="@layout/widget_torch">
 </appwidget-provider>
 
-第二部分 @layout/widget_torch
+//第二部分 @layout/widget_torch
 
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -68,7 +68,7 @@
 4. 基于 `AppWidgetProvider` 操作小程序。 **注意：更新小程序样式，必须通过 `onUpdate()`生命周期函数进行**  
   `onReceive()` 函数是此页面所有函数执行的基础，必须调用 `super.onReceive(context, intent);` 否则生命周期函数不再触发
 
-```
+```java
 
     @Override
     public void onUpdate(Context context, AppWidgetManager appWidgetManager,
@@ -109,8 +109,8 @@
 
 5. 打开闪光灯。 `camera` 方式在Android 6以后被废弃，需要判断版本调用不同API。 注意： 此处调用基于反射，高版本API不能直接  
   在此处调用，可以通过其他Class封装调用， 模拟器测试Android API 16报错 
-```
-   省略调用部分
+```java
+   //省略调用部分
    
    private void handleCamera(Context context){
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) {
@@ -135,7 +135,7 @@
 
 6. 打开闪光灯时，通知栏显示， 点击通知栏，调用小程序手电状态切换的receiver。  此处增加 TorchService  
    **注意: `pendingIntent` 必须通过`PendingIntent.getBroadcast()` 派发`broadcast`, 否则`receiver` 接收不到**
-```
+```java
     @Override
     public int onStartCommand(Intent intent, int flags, int startId) {
         startTorchNotification();
