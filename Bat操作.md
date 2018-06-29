@@ -141,5 +141,8 @@ if %b% == 1 set result=true
 if "%result%" == "true" (
     do something
 )
+如果用else, else左右要有空格
+`) else (`  不能  `)else(`
+
 
 ```
