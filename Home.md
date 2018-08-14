@@ -96,6 +96,7 @@
 * [[How To Scan A Created File|Android-Scan-Media-Files]]
 * [[Android 手电筒小程序|Android 手电筒小程序]]
 * [[cancel postDelays|Android-cancel-postDelays]]
+* Service中不能弹出Dialog
 # Webpack
 * [[WebPack 汇总|WebPack]]
 * [[webpack plugin开发注意事项|webpack-plugins]]
