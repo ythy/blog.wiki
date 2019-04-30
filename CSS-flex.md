@@ -43,4 +43,7 @@ Setting it to 0 prevents collapsing beyond their minimum widths (usually restric
 When you set conflicting `width` and `flex-basis`, `flex-basis` is used. Actually, the only time width is used is when flex-basis is set to auto, which is default. Set it to whatever and it will apply. 
 
 ### conclusion
-实际应用当中 `flex: 1` 的容器如果不设置 `overflow: hiddwn`的话 容器子元素过宽或者过高，容器实际宽度或高度是会按子元素伸缩的
+- 实际应用当中 `flex: 1` 的容器如果不设置 `overflow: hidden`的话 容器子元素过宽或者过高，容器实际宽度或高度是会按子元素伸缩的
+- flex的属性默认是 `flex: 0 1 auto`, 即不会延展，但是会收缩，如果设置了`display: flex`的父容器中的子容器都没有显式设置`flex`
+属性的话， 如果其中一个子容器过大，另一个子容器相对过小并设置了`overflow: hidden`, 会导致过小的容器压缩的更小，以致于页面上不显示
+如果过小的容器没有设置`overflow: hidden`，那他的大小会超过比例宽度，而正常显示
