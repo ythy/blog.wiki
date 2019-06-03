@@ -98,6 +98,7 @@
 * [[cancel postDelays|Android-cancel-postDelays]]
 * Service中不能弹出Dialog
 * 模拟器Menu快捷键： `Ctrl + M`
+* Remove activity from recent tasks : `android:excludeFromRecents="true"`
 # Webpack
 * [[WebPack 汇总|WebPack]]
 * [[webpack plugin开发注意事项|webpack-plugins]]
