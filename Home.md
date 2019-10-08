@@ -44,6 +44,7 @@
 * `new date('2011-01-01T10:11:30Z')` 格式化在chrome浏览器会加时区换算 比实际多8小时
 * For `key-related` events, `which` relates to the key that has been pressed.returns the same value as the event's `keyCode` property
 * [[ECMAScript-Annotate|ECMAScript-Annotate]]
+* The `await` operator is used to wait for a `Promise`. It can only be used inside an `async` function. 因此，`await`的返回值就是`promise`中`resolve`的值
 # TypeScript 
 * [[常见问题汇总|TypeScript---常见问题]] 
 * [[generic keyof T|TypeScript---:-keyof-T]] 
