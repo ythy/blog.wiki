@@ -30,6 +30,7 @@
 * `flex:1;` 在IE下会向下继承，子元素不需要此属性的需要设置`flex: none`恢复
 * [[flex属性详解|CSS-flex]]
 * [[scrolltop return 0|CSS-scrolltop-return-0]]
+* 由于伪元素是CSS生成的，不在DOM中，所以JS不能操作pseudo element
 # ECMAScript
 * [[promise chains 项目应用|ECMAScript---Promise-chains]] 
 * [[Array Sort|ECMAScript---Array-Sort]]
