@@ -5,6 +5,8 @@
 * `git commit -a -m 'log' ` 本地提交
 * `git push XXX master` Pushing to Your Remotes>
 
+* `git pull XXX master` 拉取最新文件
+
 ### 资源  
 * [Basic Git commands](https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html)  
 
