@@ -101,6 +101,7 @@
 * Service中不能弹出Dialog
 * 模拟器Menu快捷键： `Ctrl + M`
 * Remove activity from recent tasks : `android:excludeFromRecents="true"`
+* Smali语法参考地址：[dalvik_opcodes](http://pallergabor.uw.hu/androidblog/dalvik_opcodes.html)
 # Webpack
 * [[WebPack 汇总|WebPack]]
 * [[webpack plugin开发注意事项|webpack-plugins]]
