@@ -31,6 +31,7 @@
 * [[flex属性详解|CSS-flex]]
 * [[scrolltop return 0|CSS-scrolltop-return-0]]
 * 由于伪元素是CSS生成的，不在DOM中，所以JS不能操作pseudo element
+* IE浏览器里 `flex: 1 0 0px` 这里的`flex-basis: 0px` 不能简写成`flex: 1 0 0p`
 # ECMAScript
 * [[promise chains 项目应用|ECMAScript---Promise-chains]] 
 * [[Array Sort|ECMAScript---Array-Sort]]
